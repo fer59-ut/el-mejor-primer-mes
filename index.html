@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>el mejor primer mes de mi vida</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            min-height: 100vh;
+            padding: 24px;
+            color: #1c1424;
+            position: relative;
+            overflow-x: hidden;
+            background:
+                radial-gradient(circle at top left, rgba(255, 196, 226, 0.35), transparent 30%),
+                radial-gradient(circle at bottom right, rgba(109, 63, 163, 0.35), transparent 28%),
+                linear-gradient(135deg, #08070d 0%, #22122f 35%, #4a1f59 70%, #f4c8dc 100%);
+            background-size: cover;
+        }
+
+        body::before,
+        body::after {
+            content: "";
+            position: fixed;
+            border-radius: 50%;
+            pointer-events: none;
+            opacity: 0.28;
+            filter: blur(24px);
+            animation: floatGlow 8s ease-in-out infinite alternate;
+        }
+
+        body::before {
+            width: 240px;
+            height: 240px;
+            background: #8b5ad8;
+            top: -70px;
+            left: -50px;
+        }
+
+        body::after {
+            width: 280px;
+            height: 280px;
+            background: #f7bad8;
+            bottom: -90px;
+            right: -70px;
+        }
+
+        @keyframes floatGlow {
+            from { transform: translate(0, 0) scale(1); }
+            to { transform: translate(15px, 20px) scale(1.08); }
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: rgba(255, 248, 252, 0.96);
+            padding: 55px 40px;
+            border-radius: 24px;
+            border: 3px solid #f4c8dc;
+            box-shadow:
+                0 0 0 2px rgba(109, 63, 163, 0.4),
+                0 0 20px rgba(244, 200, 220, 0.6),
+                0 0 45px rgba(109, 63, 163, 0.35);
+            position: relative;
+            overflow: hidden;
+            animation: pulseFrame 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulseFrame {
+            from { box-shadow: 0 0 0 2px rgba(109, 63, 163, 0.35), 0 0 15px rgba(244, 200, 220, 0.45), 0 0 35px rgba(109, 63, 163, 0.22); }
+            to { box-shadow: 0 0 0 2px rgba(109, 63, 163, 0.55), 0 0 25px rgba(244, 200, 220, 0.8), 0 0 55px rgba(109, 63, 163, 0.35); }
+        }
+
+        .container::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(109, 63, 163, 0.06), rgba(243, 200, 220, 0.08));
+            pointer-events: none;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c1a3f;
+            font-size: 2.4rem;
+            margin-bottom: 32px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            position: relative;
+            z-index: 2;
+            text-shadow: 0 2px 8px rgba(109, 63, 163, 0.15);
+            animation: glow 2.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                transform: scale(1);
+                text-shadow: 0 0 0 rgba(109, 63, 163, 0.1);
+            }
+            to {
+                transform: scale(1.01);
+                text-shadow: 0 0 12px rgba(244, 200, 220, 0.45);
+            }
+        }
+
+        h1::before {
+            content: "💖";
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        h1::after {
+            content: "💗";
+            display: block;
+            font-size: 1.1rem;
+            margin: 10px auto 0;
+        }
+
+        .letter-content {
+            line-height: 1.9;
+            color: #2f233c;
+            font-size: 1.03rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .letter-content p {
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        .letter-content strong {
+            color: #5b2b91;
+            font-weight: 700;
+            font-size: 1.12em;
+            text-shadow: 0 1px 3px rgba(109, 63, 163, 0.15);
+        }
+
+        .letter-content strong::before {
+            content: "💗 ";
+        }
+
+        .letter-content strong::after {
+            content: " 💗";
+        }
+
+        .signature {
+            margin-top: 34px;
+            text-align: right;
+            padding: 18px 20px;
+            border-top: 2px solid rgba(109, 63, 163, 0.25);
+            color: #4b355c;
+        }
+
+        .signature p {
+            margin: 6px 0;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .letter-content {
+                font-size: 0.96rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 14px;
+            }
+
+            .container {
+                padding: 28px 16px;
+                border-radius: 16px;
+            }
+
+            h1 {
+                font-size: 1.4rem;
+                margin-bottom: 24px;
+            }
+
+            .letter-content {
+                font-size: 0.9rem;
+                line-height: 1.7;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>El mejor primer mes de mi vida 💕</h1>
+        
+        <div class="letter-content">
+            <p><strong>Mi amor:</strong></p>
+
+            <p>Hoy cumplimos nuestro primer mes juntos.</p>
+
+            <p>Y la verdad... todavía me cuesta creer que pueda llamarte "mi novia". A veces lo pienso y se me escapa una sonrisa, porque nunca imaginé que alguien pudiera llegar a hacerme tan feliz en tan poco tiempo.</p>
+
+            <p>Puede que para muchas personas un mes no sea mucho, pero para mí ha significado más de lo que las palabras pueden explicar. En solo treinta días lograste convertirte en la persona en la que pienso cuando despierto, en la primera a la que quiero contarle cómo estuvo mi día y en la última que pasa por mi mente antes de dormir.</p>
+
+            <p>No sé si el destino existe o si simplemente fue una casualidad, pero si fue una casualidad... es la más bonita que me ha pasado.</p>
+
+            <p>Porque entre millones de personas, la vida decidió cruzar nuestros caminos.</p>
+
+            <p>Y, sinceramente, creo que fue la mejor decisión que pudo haber tomado.</p>
+
+            <p>Antes de conocerte mis días eran normales.</p>
+
+            <p>Ahora siempre espero un mensaje tuyo.</p>
+
+            <p>Espero escuchar tu voz.</p>
+
+            <p>Espero nuestras llamadas.</p>
+
+            <p>Espero cualquier momento en el que pueda estar contigo.</p>
+
+            <p>Y eso me hace darme cuenta de algo muy bonito...</p>
+
+            <p><strong>Tú te convertiste en mi momento favorito del día.</strong></p>
+
+            <p>Todavía recuerdo aquella llamada en la que nos quedamos despiertos hasta casi la una de la mañana.</p>
+
+            <p>Empezamos hablando como cualquier otro día y, cuando nos dimos cuenta, ya era tardísimo.</p>
+
+            <p>Pero ninguno quería despedirse.</p>
+
+            <p>Ninguno quería colgar.</p>
+
+            <p>Era como si los dos buscáramos cualquier excusa para seguir un ratito más juntos.</p>
+
+            <p>Y, aunque parezca algo pequeño, ese recuerdo significa muchísimo para mí.</p>
+
+            <p>Porque entendí que cuando estoy contigo el tiempo deja de importar.</p>
+
+            <p>Las horas pasan volando.</p>
+
+            <p>Y aun así... siempre siento que me faltó un poquito más de ti.</p>
+
+            <p>También me acuerdo de cuando nos pusimos a jugar Roblox en llamada hasta casi la una de la mañana.</p>
+
+            <p>Si alguien nos hubiera visto, seguramente habría pensado que solo éramos dos personas jugando.</p>
+
+            <p>Pero para mí fue muchísimo más que eso.</p>
+
+            <p>Fue uno de esos momentos en los que me di cuenta de que no necesito hacer algo extraordinario para ser feliz.</p>
+
+            <p>Me basta con escucharte reír.</p>
+
+            <p>Con escuchar cómo te emocionabas.</p>
+
+            <p>Con hacer tonterías contigo.</p>
+
+            <p>Con saber que estabas del otro lado de la llamada.</p>
+
+            <p>Porque contigo incluso las cosas más simples terminan convirtiéndose en mis recuerdos favoritos.</p>
+
+            <p>Y creo que eso es lo más bonito del amor.</p>
+
+            <p>Que no importa qué estemos haciendo.</p>
+
+            <p>Si estoy contigo...</p>
+
+            <p>Todo vale la pena.</p>
+
+            <p>También quiero agradecerte por la carta tan hermosa que me escribiste.</p>
+
+            <p>Todavía no encuentro las palabras para decirte lo mucho que significó para mí.</p>
+
+            <p>La leí una vez.</p>
+
+            <p>Después otra.</p>
+
+            <p>Y otra más.</p>
+
+            <p>Y cada vez encontraba algo nuevo que me hacía sonreír.</p>
+
+            <p>Sentí todo el amor que pusiste en cada palabra.</p>
+
+            <p>Sentí tus miedos.</p>
+
+            <p>Tus recuerdos.</p>
+
+            <p>Tus ilusiones.</p>
+
+            <p>Y también sentí la enorme suerte que tengo de que una persona como tú me quiera de la forma en la que lo haces.</p>
+
+            <p>Gracias por confiar en mí.</p>
+
+            <p>Gracias por abrirme tu corazón.</p>
+
+            <p>Y gracias por hacerme sentir tan amado.</p>
+
+            <p>Quiero que sepas algo...</p>
+
+            <p>Tú también eres mi lugar seguro.</p>
+
+            <p>Hay días en los que todo parece salir mal.</p>
+
+            <p>Días en los que me siento cansado o preocupado.</p>
+
+            <p>Pero basta con ver un mensaje tuyo para que algo dentro de mí se tranquilice.</p>
+
+            <p>Es increíble cómo una sola persona puede hacer tanto por otra sin siquiera darse cuenta.</p>
+
+            <p>Y esa persona eres tú.</p>
+
+            <p>Hay muchísimas cosas que amo de ti.</p>
+
+            <p>Amo tus ojos.</p>
+
+            <p>Porque siento que en ellos puedo perderme durante horas.</p>
+
+            <p>Amo tu sonrisa.</p>
+
+            <p>Porque tiene el poder de alegrarme incluso en los días más difíciles.</p>
+
+            <p>Amo tu risa.</p>
+
+            <p>Porque es uno de los sonidos más bonitos que he escuchado.</p>
+
+            <p>Amo tu voz.</p>
+
+            <p>Porque podría pasar toda la noche escuchándote hablar y nunca me cansaría.</p>
+
+            <p>Amo cuando me cuentas cómo estuvo tu día.</p>
+
+            <p>Amo cuando me preguntas si ya comí.</p>
+
+            <p>Amo cuando me llamas "mi amor".</p>
+
+            <p>Amo tus detalles.</p>
+
+            <p>Tu forma de querer.</p>
+
+            <p>Tu paciencia.</p>
+
+            <p>Tu corazón.</p>
+
+            <p>Pero, si soy completamente sincero...</p>
+
+            <p>Lo que más amo es cómo me siento cuando estoy contigo.</p>
+
+            <p>Porque contigo no tengo miedo de ser yo.</p>
+
+            <p>Puedo decir tonterías.</p>
+
+            <p>Puedo reírme sin preocuparme por nada.</p>
+
+            <p>Puedo hablarte de cualquier cosa.</p>
+
+            <p>Y también puedo quedarme en silencio.</p>
+
+            <p>Porque contigo hasta el silencio se siente bonito.</p>
+
+            <p>Gracias por hacerme sentir suficiente.</p>
+
+            <p>Gracias por hacerme sentir querido.</p>
+
+            <p>Gracias por llegar a mi vida justo cuando no sabía que necesitaba a alguien como tú.</p>
+
+            <p>Y quiero que sepas algo que quizá nunca te había dicho de esta manera.</p>
+
+            <p><strong>Eres lo mejor que me ha pasado en la vida.</strong></p>
+
+            <p>No lo digo por decir.</p>
+
+            <p>Lo digo porque desde que llegaste todo cambió.</p>
+
+            <p>Cambió mi forma de sonreír.</p>
+
+            <p>Cambió mi forma de ver los días.</p>
+
+            <p>Cambió mi forma de entender el amor.</p>
+
+            <p>Y cambió mi corazón.</p>
+
+            <p>Porque ahora lleva tu nombre.</p>
+
+            <p>A veces me pongo a pensar en todas las personas que existen en este mundo.</p>
+
+            <p>Y de verdad no entiendo cómo tuve tanta suerte de encontrarte.</p>
+
+            <p>Porque podrías haber coincidido con cualquier otra persona.</p>
+
+            <p>Pero coincidiste conmigo.</p>
+
+            <p>Y créeme...</p>
+
+            <p>Nunca voy a dejar de agradecer eso.</p>
+
+            <p>No sé qué vaya a pasar dentro de un año.</p>
+
+            <p>O dentro de cinco.</p>
+
+            <p>O dentro de diez.</p>
+
+            <p>Pero sí sé una cosa.</p>
+
+            <p>Quiero seguir creando recuerdos contigo.</p>
+
+            <p>Quiero seguir desvelándome hablando contigo.</p>
+
+            <p>Quiero seguir jugando Roblox hasta que se nos haga de madrugada sin darnos cuenta.</p>
+
+            <p>Quiero seguir escuchando tu risa.</p>
+
+            <p>Quiero seguir celebrando cada mes a tu lado.</p>
+
+            <p>Quiero seguir aprendiendo a amarte un poquito más cada día.</p>
+
+            <p>No prometo ser perfecto.</p>
+
+            <p>Porque sé que voy a cometer errores.</p>
+
+            <p>Pero sí te prometo algo.</p>
+
+            <p>Voy a elegirte todos los días.</p>
+
+            <p>Incluso cuando las cosas sean difíciles.</p>
+
+            <p>Voy a cuidar tu corazón como si fuera el mío.</p>
+
+            <p>Voy a abrazarte cuando sientas que el mundo pesa demasiado.</p>
+
+            <p>Voy a escucharte cuando necesites hablar.</p>
+
+            <p>Y voy a hacer todo lo posible para que nunca dudes del inmenso amor que siento por ti.</p>
+
+            <p>Porque eres tú.</p>
+
+            <p>Y siempre has sido tú.</p>
+
+            <p>Si pudiera pedirle un deseo al universo, no pediría dinero.</p>
+
+            <p>No pediría fama.</p>
+
+            <p>No pediría éxito.</p>
+
+            <p>Pediría poder encontrarte una y otra vez.</p>
+
+            <p>Porque si existieran mil vidas diferentes...</p>
+
+            <p>En las mil volvería a enamorarme de ti.</p>
+
+            <p>Y si el destino me preguntara una y otra vez con quién quiero compartir mi vida...</p>
+
+            <p>Siempre respondería tu nombre.</p>
+
+            <p>Porque no quiero un "para siempre" con cualquiera.</p>
+
+            <p>Quiero un "para siempre" contigo.</p>
+
+            <p>Quiero seguir celebrando meses contigo.</p>
+
+            <p>Quiero seguir haciendo recuerdos contigo.</p>
+
+            <p>Quiero seguir enamorándome de ti todos los días.</p>
+
+            <p>Y quiero que, cuando seamos viejitos, podamos recordar este primer mes y reírnos de aquellas noches en las que nos daban la una de la mañana porque ninguno quería despedirse, de las partidas de Roblox que parecían durar cinco minutos aunque pasaran horas, y de cómo, sin darnos cuenta, empezamos a construir una historia que valió la pena vivir.</p>
+
+            <p>Gracias por existir.</p>
+
+            <p>Gracias por llegar a mi vida.</p>
+
+            <p>Gracias por elegirme.</p>
+
+            <p>Y gracias por demostrarme que el amor bonito sí existe.</p>
+
+            <p><strong>Feliz primer mes, mi amor.</strong></p>
+
+            <p>Te amo muchísimo.</p>
+
+            <p>Más de lo que estas palabras pueden explicar.</p>
+
+            <p>Más de lo que cualquier carta podría escribir.</p>
+
+            <p>Y si algún día dudas de cuánto significas para mí...</p>
+
+            <p>Recuerda esto:</p>
+
+            <p><strong>Si pudiera volver a vivir mi vida desde el principio, solo cambiaría una cosa: te buscaría antes, para poder amarte durante mucho más tiempo.</strong></p>
+
+            <div class="signature">
+                <p><strong>Con todo mi corazón,</strong></p>
+                <p><strong>Tu lunita. 🌙❤️</strong></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
